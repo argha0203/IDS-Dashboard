@@ -1,0 +1,8 @@
+body{ font-family: Arial, Helvetica, sans-serif; background:#f4f6f8; color:#222;}
+.container{ max-width:1100px; margin:20px auto; padding:20px;}
+.panels{ display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+.panel{ background:#fff; padding:12px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05);} 
+#alerts{ max-height:480px; overflow:auto; }
+.alert-item{ border-bottom:1px solid #eee; padding:8px 4px; }
+.alert-time{ font-size:12px; color:#888; }
+@media(max-width:800px){ .panels{ grid-template-columns:1fr; } }
